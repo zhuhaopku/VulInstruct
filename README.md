@@ -1,4 +1,4 @@
-# VulInstruct: Specification-Guided Vulnerability Detection 🔒
+# VulInstruct: Specification-Guided Vulnerability Detection 
 
 Specification-guided vulnerability detection using general security knowledge, domain-specific NVD evidence, and root-cause evaluation.
 
